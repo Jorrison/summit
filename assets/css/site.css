@@ -1344,3 +1344,137 @@ a.org-card .org-name, a.org-card.host .org-name { font-weight: 600; }
 /* 去掉链接自带下划线，仅保留从左向右展开的动效线 */
 a.org-card, a.org-card:hover, a.org-card .org-name { text-decoration: none; }
 a.org-card .org-name::after { transform-origin: left center; }
+
+/* ============================================================
+   移动端适配层（最后生效，覆盖桌面规则）
+   ============================================================ */
+@media (max-width: 1024px) {
+  .site-nav { display: none; }
+  .header-inner { height: 60px; gap: 12px; }
+  .brand-logo img { height: 28px; max-width: 120px; }
+  .brand-logo.press img { height: 28px; max-width: 52px; }
+  .header-actions .btn-sm { font-size: 12px; padding: 6px 12px; }
+}
+
+@media (max-width: 720px) {
+  html { scroll-snap-type: none; }
+  body { font-size: 15px; overflow-x: hidden; }
+  .wrap { padding: 0 16px; max-width: 100%; }
+
+  /* 顶部 */
+  .header-inner { height: 54px; gap: 8px; }
+  .brand-group { gap: 8px; min-width: 0; }
+  .brand-sep, .brand-en, .lang-switch { display: none; }
+  .brand-logo img { height: 24px; max-width: 90px; }
+  .brand-logo.press img { height: 24px; max-width: 34px; }
+  .brand-cn { font-size: 12.5px; letter-spacing: -0.01em; }
+  .header-actions { gap: 5px; margin-left: auto; }
+  .header-actions .btn-sm { font-size: 11.5px; padding: 5px 10px; white-space: nowrap; }
+
+  /* 首屏 */
+  .hero { min-height: 100svh; padding: 54px 0 0; }
+  .hero-copy { padding: 0 20px 132px; }
+  .hero-badge { font-size: 11px; padding: 6px 12px; }
+  .hero-title { font-size: clamp(25px, 7.4vw, 36px); line-height: 1.18; }
+  .hero-title .line { letter-spacing: -0.02em; }
+  .hero-sub { font-size: 13px; line-height: 1.7; max-width: 100%; }
+  .hero-thumbs {
+    gap: 5px;
+    margin-bottom: 14px;
+    padding: 0 16px 4px;
+    justify-content: flex-start;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+  .hero-thumbs::-webkit-scrollbar { display: none; }
+  .hero-thumbs button { width: 40px; height: 25px; flex: 0 0 auto; }
+  .hero-foot { padding: 0 16px 26px; }
+  .hero-actions { width: 100%; flex-direction: column; gap: 10px; }
+  .hero-actions .btn { width: 100%; min-width: 0; font-size: 15.5px; padding: 14px 18px; }
+  .hero-meta { grid-template-columns: 1fr 1fr; gap: 12px 14px; }
+  .hero-meta dt { font-size: 10px; }
+  .hero-meta dd { font-size: 12.5px; }
+
+  /* 通用区块 */
+  .section, .cta { min-height: auto; padding: 60px 0 40px; }
+  .section-head { margin-bottom: 16px; }
+  h2 { font-size: clamp(22px, 6vw, 29px); line-height: 1.25; }
+  .section-num { font-size: 11px; }
+  .section-lead { font-size: 13.5px; line-height: 1.75; }
+  .note { font-size: 12px; line-height: 1.7; }
+  .grid.g2, .grid.g3, .grid.g4 { grid-template-columns: 1fr !important; gap: 12px; }
+  .card { padding: 18px; }
+  .card h3 { font-size: 16px; line-height: 1.35; }
+  .card p, .card li { font-size: 13.5px; line-height: 1.7; }
+  .card-num { font-size: 11px; }
+
+  /* 视频区 */
+  .video-grid { grid-template-columns: 1fr !important; gap: 24px; }
+  .video-frame { width: 100%; }
+  .video-points li { grid-template-columns: 1fr !important; gap: 4px; white-space: normal; font-size: 13.5px; }
+
+  /* 时程 */
+  .timeline { display: flex; flex-direction: column; gap: 16px; }
+  .tl-item { width: 100% !important; padding-left: 22px; padding-bottom: 4px; }
+  .tl-item::before, .tl-item::after { display: none; }
+  .tl-date { font-size: 11.5px; }
+  .tl-title { font-size: 15px; }
+  .tl-desc { font-size: 13px; line-height: 1.65; }
+  .countdown { margin-top: 28px; gap: 8px; }
+  .countdown .cd-num { font-size: 42px; }
+  .countdown .cd-label { font-size: 13px; }
+
+  /* 组织架构 */
+  .org { margin-top: 16px; gap: 16px; }
+  .org-group { grid-template-columns: 1fr !important; gap: 6px; }
+  .org-label { padding-top: 0; font-size: 11.5px; }
+  .org-cards.g3, .org-cards.g2 { grid-template-columns: 1fr !important; }
+  .org-card { padding: 14px 16px; }
+  .org-name { font-size: 13.5px; }
+  .org-card.host .org-name { font-size: 14.5px; }
+
+  /* 注册费 */
+  .fee-card { padding: 18px; }
+  .fee-card h3 { font-size: 15px; }
+
+  /* 落版 */
+  .cta-inner { flex-direction: column; align-items: flex-start; gap: 20px; }
+  .cta-inner .btn { width: 100%; }
+}
+
+@media (max-width: 380px) {
+  .brand-cn { font-size: 11.5px; }
+  .header-actions .btn-sm { font-size: 11px; padding: 5px 8px; }
+  .hero-title { font-size: 24px; }
+  .countdown .cd-num { font-size: 36px; }
+}
+
+/* 移动端修正：标题受 .hero h1 旧规则压制，这里提升特异性 */
+@media (max-width: 720px) {
+  .hero h1.hero-title,
+  .hero .hero-title {
+    font-size: clamp(23px, 6.9vw, 31px) !important;
+    line-height: 1.22 !important;
+    letter-spacing: -0.02em !important;
+  }
+  html[lang="en"] .hero h1.hero-title,
+  html[lang="en"] .hero .hero-title { font-size: clamp(20px, 5.8vw, 27px) !important; }
+  .hero h1.hero-title .line,
+  .hero .hero-title .line { font-size: inherit; }
+  .hero-copy { max-width: 100%; }
+  .hero-title, .hero-title .line { word-break: break-word; overflow-wrap: anywhere; }
+  .hero-actions .btn-ghost { display: none; }
+  img, video, iframe, canvas { max-width: 100%; height: auto; }
+  .hero-sub { margin-top: 14px; }
+}
+
+@media (max-width: 430px) {
+  .header-actions .btn-ghost { display: none; }
+  .brand-logo img { height: 22px; max-width: 78px; }
+  .brand-logo.press img { height: 22px; max-width: 30px; }
+  .hero h1.hero-title, .hero .hero-title { font-size: clamp(21px, 6.6vw, 27px) !important; }
+  .hero-sub { font-size: 12.5px; }
+  .hero-meta dt { font-size: 9.5px; }
+  .hero-meta dd { font-size: 11.5px; }
+}
