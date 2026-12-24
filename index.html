@@ -1,0 +1,689 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>首届香港青年学者峰会 · Inaugural Hong Kong Young Scholars Summit 2027</title>
+  <meta name="description" content="首届香港青年学者峰会（Inaugural Hong Kong Young Scholars Summit 2027）官方投稿与评审系统。2027 年 3 月于香港举行，主题为智能系统与可持续未来。" />
+  <link rel="icon" type="image/png" href="favicon.png" />
+  <link rel="apple-touch-icon" href="favicon.png" />
+  <link rel="stylesheet" href="assets/css/site.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <div class="brand-group">
+        <a class="brand-logo" href="https://jorrison.github.io/StillpointCapital" target="_blank" rel="noopener" aria-label="观复资本 Stillpoint Capital" title="观复资本 Stillpoint Capital">
+          <img src="assets/img/stillpoint-logo-t.png" alt="观复资本 Stillpoint Capital">
+        </a>
+        <a class="brand-logo press" href="https://www.apaph.com" target="_blank" rel="noopener" aria-label="香港亚太学术出版社" title="香港亚太学术出版社">
+          <img src="assets/img/apaph-logo-t.png" alt="香港亚太学术出版社">
+        </a>
+        <span class="brand-sep"></span>
+        <a class="brand" href="/">
+          <span class="brand-text">
+            <span class="brand-cn" data-i18n="brand.cn">首届香港青年学者峰会</span>
+            <span class="brand-en" data-i18n="brand.en">Inaugural Hong Kong Young Scholars Summit</span>
+          </span>
+        </a>
+      </div>
+      <nav class="site-nav">
+        <a href="#about" data-i18n="nav.about">定位</a>
+        <a href="#tracks" data-i18n="nav.tracks">分论坛</a>
+        <a href="#types" data-i18n="nav.types">投稿</a>
+        <a href="#timeline" data-i18n="nav.timeline">时程</a>
+        <a href="#publication" data-i18n="nav.publication">出版</a>
+        <a href="#committee" data-i18n="nav.committee">组织</a>
+        <a href="#fees" data-i18n="nav.fees">注册费</a>
+      </nav>
+      <div class="header-actions">
+        <div class="lang-switch" id="langSwitch"></div>
+        <a class="btn btn-sm btn-ghost" href="http://localhost:8080/index.php/hkys2027/login" data-i18n="nav.login">登录</a>
+        <a class="btn btn-sm btn-primary" href="http://localhost:8080/index.php/hkys2027/submissions" data-i18n="nav.submit">投稿</a>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero" id="hero">
+    <div class="hero-slides">
+      <article class="hero-slide is-active">
+        <div class="hero-bg bg-1" style="background-image:url('assets/img/hk-harbour.jpg')"></div>
+        <div class="hero-copy">
+          <span class="hero-badge" data-i18n="slide.1.badge">2027 年 3 月 · 香港</span>
+          <h1 class="hero-title">
+            <span class="line-wrap"><span class="line" style="--d:.12s" data-i18n="slide.1.l1">首届香港青年学者峰会</span></span>
+            <span class="line-wrap"><span class="line en" style="--d:.26s" data-i18n="slide.1.l2">The Inaugural Hong Kong Young Scholars Summit</span></span>
+          </h1>
+          <p class="hero-sub" data-i18n="slide.1.sub"></p>
+        </div>
+      </article>
+
+      <article class="hero-slide">
+        <div class="hero-bg bg-2" style="background-image:url('assets/img/cityu-campus.png')"></div>
+        <div class="hero-copy">
+          <span class="hero-badge" data-i18n="slide.2.badge">两个分论坛 · 一个主会场</span>
+          <h1 class="hero-title">
+            <span class="line-wrap"><span class="line" style="--d:.12s" data-i18n="slide.2.l1">先主会场，后分论坛</span></span>
+            <span class="line-wrap"><span class="line en" style="--d:.26s" data-i18n="slide.2.l2">Engineering for Sustainability · AI, Society and Governance</span></span>
+          </h1>
+          <p class="hero-sub" data-i18n="slide.2.sub"></p>
+        </div>
+      </article>
+
+      <article class="hero-slide">
+        <div class="hero-bg bg-3" style="background-image:url('assets/img/cuhk-campus.jpg')"></div>
+        <div class="hero-copy">
+          <span class="hero-badge" data-i18n="slide.3.badge">征稿开放</span>
+          <h1 class="hero-title">
+            <span class="line-wrap"><span class="line" style="--d:.12s" data-i18n="slide.3.l1">现在提交你的论文</span></span>
+            <span class="line-wrap"><span class="line en" style="--d:.26s" data-i18n="slide.3.l2">Submit your paper by January 2027</span></span>
+          </h1>
+          <p class="hero-sub" data-i18n="slide.3.sub"></p>
+        </div>
+      </article>
+
+      <article class="hero-slide">
+        <div class="hero-bg bg-1" style="background-image:url('assets/img/city-shanghai.jpg')"></div>
+        <div class="hero-copy">
+          <span class="hero-badge" data-i18n="slide.4.badge">区域视野</span>
+          <h1 class="hero-title">
+            <span class="line-wrap"><span class="line" style="--d:.08s" data-i18n="slide.4.l1">从香港出发，连接湾区与全国</span></span>
+            <span class="line-wrap"><span class="line en" style="--d:.18s" data-i18n="slide.4.l2">A regional network of young researchers</span></span>
+          </h1>
+        </div>
+      </article>
+
+      <article class="hero-slide">
+        <div class="hero-bg bg-1" style="background-image:url('assets/img/city-chongqing.jpg')"></div>
+        <div class="hero-copy">
+          <span class="hero-badge" data-i18n="slide.5.badge">跨城联动</span>
+          <h1 class="hero-title">
+            <span class="line-wrap"><span class="line" style="--d:.08s" data-i18n="slide.5.l1">让不同城市的研究彼此看见</span></span>
+            <span class="line-wrap"><span class="line en" style="--d:.18s" data-i18n="slide.5.l2">From campus labs to policy rooms</span></span>
+          </h1>
+        </div>
+      </article>
+
+      <article class="hero-slide">
+        <div class="hero-bg bg-1" style="background-image:url('assets/img/campus-hku.png')"></div>
+        <div class="hero-copy">
+          <span class="hero-badge" data-i18n="slide.6.badge">校园现场</span>
+          <h1 class="hero-title">
+            <span class="line-wrap"><span class="line" style="--d:.08s" data-i18n="slide.6.l1">把讨论放回真实的校园</span></span>
+            <span class="line-wrap"><span class="line en" style="--d:.18s" data-i18n="slide.6.l2">The University of Hong Kong</span></span>
+          </h1>
+        </div>
+      </article>
+
+      <article class="hero-slide">
+        <div class="hero-bg bg-1" style="background-image:url('assets/img/campus-a.png')"></div>
+        <div class="hero-copy">
+          <span class="hero-badge" data-i18n="slide.7.badge">双盲评审</span>
+          <h1 class="hero-title">
+            <span class="line-wrap"><span class="line" style="--d:.08s" data-i18n="slide.7.l1">认真对待每一份在研成果</span></span>
+            <span class="line-wrap"><span class="line en" style="--d:.18s" data-i18n="slide.7.l2">Two reviewers, written comments, clear decisions</span></span>
+          </h1>
+        </div>
+      </article>
+
+      <article class="hero-slide">
+        <div class="hero-bg bg-1" style="background-image:url('assets/img/campus-b.jpg')"></div>
+        <div class="hero-copy">
+          <span class="hero-badge" data-i18n="slide.8.badge">2027 年 3 月</span>
+          <h1 class="hero-title">
+            <span class="line-wrap"><span class="line" style="--d:.08s" data-i18n="slide.8.l1">香港见</span></span>
+            <span class="line-wrap"><span class="line en" style="--d:.18s" data-i18n="slide.8.l2">See you in Hong Kong</span></span>
+          </h1>
+        </div>
+      </article>
+    </div>
+
+    <div class="hero-thumbs" id="heroDots">
+      <button type="button" class="on" style="background-image:url('assets/img/hk-harbour.jpg')" aria-label="1"></button>
+      <button type="button" style="background-image:url('assets/img/cityu-campus.png')" aria-label="2"></button>
+      <button type="button" style="background-image:url('assets/img/cuhk-campus.jpg')" aria-label="3"></button>
+      <button type="button" style="background-image:url('assets/img/city-shanghai.jpg')" aria-label="4"></button>
+      <button type="button" style="background-image:url('assets/img/city-chongqing.jpg')" aria-label="5"></button>
+      <button type="button" style="background-image:url('assets/img/campus-hku.png')" aria-label="6"></button>
+      <button type="button" style="background-image:url('assets/img/campus-a.png')" aria-label="7"></button>
+      <button type="button" style="background-image:url('assets/img/campus-b.jpg')" aria-label="8"></button>
+    </div>
+
+    <div class="wrap hero-foot">
+      <div class="hero-actions">
+        <a class="btn btn-primary btn-shimmer" href="http://localhost:8080/index.php/hkys2027/submissions"><span data-i18n="hero.ctaPrimary">立即投稿</span></a>
+        <a class="btn btn-ghost" href="templates/HKYS2027-Paper-Template.docx" download><span data-i18n="hero.ctaSecondary">下载投稿模板</span></a>
+      </div>
+      <dl class="hero-meta">
+        <div>
+          <dt data-i18n="hero.meta.date.label">时间</dt>
+          <dd data-i18n="hero.meta.date.value">2027 年 3 月（拟）</dd>
+        </div>
+        <div>
+          <dt data-i18n="hero.meta.venue.label">地点</dt>
+          <dd data-i18n="hero.meta.venue.value">香港城市大学（拟）</dd>
+        </div>
+        <div>
+          <dt data-i18n="hero.meta.lang.label">工作语言</dt>
+          <dd data-i18n="hero.meta.lang.value">中英双语，英文为准</dd>
+        </div>
+        <div>
+          <dt data-i18n="hero.meta.review.label">评审方式</dt>
+          <dd data-i18n="hero.meta.review.value">双盲评审</dd>
+        </div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="section video-section" id="video">
+    <div class="wrap video-grid">
+      <div class="video-holder">
+        <div class="video-frame" id="videoFrame">
+          <span class="video-badge">16 : 9</span>
+          <div class="video-placeholder" id="videoPlaceholder">
+            <span class="play-dot">▶</span>
+            <p data-i18n="video.pending">峰会短片正在剪辑，上线后替换此处</p>
+          </div>
+        </div>
+      </div>
+      <div class="video-copy">
+        <span class="section-num" data-i18n="video.num">峰会短片</span>
+        <h2 data-i18n="video.title">一场为青年学者而设的工作坊型峰会</h2>
+        <p class="video-lead" data-i18n="video.lead"></p>
+        <ul class="video-points">
+          <li>
+            <strong data-i18n="video.p1.t">双盲评审</strong>
+            <span data-i18n="video.p1.d"></span>
+          </li>
+          <li>
+            <strong data-i18n="video.p2.t">充分讨论</strong>
+            <span data-i18n="video.p2.d"></span>
+          </li>
+          <li>
+            <strong data-i18n="video.p3.t">成果出口</strong>
+            <span data-i18n="video.p3.d"></span>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="about">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-num" data-i18n="about.num">01 · 定位</span>
+        <h2 data-i18n="about.title">一个工作坊型的跨学科学术峰会</h2>
+      </div>
+      <p class="section-lead" data-i18n="about.lead"></p>
+      <div class="grid g3">
+        <article class="card">
+          <span class="card-num">01</span>
+          <h3 data-i18n="about.c1.t">可被引用的报告机会</h3>
+          <p data-i18n="about.c1.d"></p>
+        </article>
+        <article class="card">
+          <span class="card-num">02</span>
+          <h3 data-i18n="about.c2.t">合规的特刊稿源</h3>
+          <p data-i18n="about.c2.d"></p>
+        </article>
+        <article class="card">
+          <span class="card-num">03</span>
+          <h3 data-i18n="about.c3.t">可复制的办会模板</h3>
+          <p data-i18n="about.c3.d"></p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt" id="tracks">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-num" data-i18n="tracks.num">02 · 分论坛</span>
+        <h2 data-i18n="tracks.title">先主会场，后分论坛</h2>
+      </div>
+      <p class="section-lead" data-i18n="tracks.lead"></p>
+      <div class="grid g2">
+        <article class="card track-card clickable" data-href="http://localhost:8080/index.php/hkys2027/submissions" role="link" tabindex="0">
+          <span class="track-tag" data-i18n="tracks.a.tag">Track A</span>
+          <h3 data-i18n="tracks.a.title">Engineering and Technology Solutions for Sustainable Development</h3>
+          <p class="en-sub" data-i18n="tracks.a.cn">面向可持续发展的工程与技术方案</p>
+          <p class="mt-16" data-i18n="tracks.a.scope"></p>
+          <div class="journals" data-i18n="tracks.a.journal"></div>
+        </article>
+        <article class="card track-card clickable" data-href="http://localhost:8080/index.php/hkys2027/submissions" role="link" tabindex="0">
+          <span class="track-tag" data-i18n="tracks.b.tag">Track B</span>
+          <h3 data-i18n="tracks.b.title">Society, Markets and Governance in the Age of AI</h3>
+          <p class="en-sub" data-i18n="tracks.b.cn">人工智能时代下的社会、市场与治理</p>
+          <p class="mt-16" data-i18n="tracks.b.scope"></p>
+          <div class="journals" data-i18n="tracks.b.journal"></div>
+        </article>
+      </div>
+      <div class="band">
+        <span class="band-tag" data-i18n="tracks.main.tag">Main Hall</span>
+        <div>
+          <h3 class="mb-0" data-i18n="tracks.main.title">主会场：PPt 展示与在研成果报告</h3>
+          <p data-i18n="tracks.main.desc"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="types">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-num" data-i18n="types.num">03 · 投稿</span>
+        <h2 data-i18n="types.title">投稿类型与奖项</h2>
+      </div>
+      <p class="section-lead" data-i18n="types.lead"></p>
+      <div class="grid g4">
+        <article class="card">
+          <span class="card-num">A</span>
+          <h3 data-i18n="types.c1.t">口头报告</h3>
+          <p data-i18n="types.c1.d"></p>
+        </article>
+        <article class="card">
+          <span class="card-num">B</span>
+          <h3 data-i18n="types.c2.t">工作论文</h3>
+          <p data-i18n="types.c2.d"></p>
+        </article>
+        <article class="card">
+          <span class="card-num">C</span>
+          <h3 data-i18n="types.c3.t">再报告</h3>
+          <p data-i18n="types.c3.d"></p>
+        </article>
+        <article class="card">
+          <span class="card-num">Award</span>
+          <h3 data-i18n="types.awards.t">奖项</h3>
+          <p data-i18n="types.awards.d"></p>
+        </article>
+      </div>
+      <p class="note" data-i18n="types.note"></p>
+    </div>
+  </section>
+
+  <section class="section alt" id="timeline">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-num" data-i18n="timeline.num">04 · 时程</span>
+        <h2 data-i18n="timeline.title">拟定时程</h2>
+      </div>
+      <p class="section-lead" data-i18n="timeline.lead"></p>
+      <div class="timeline">
+        <div class="tl-item now">
+          <div class="tl-date" data-i18n="timeline.d1">2026 年 12 月</div>
+          <div class="tl-title" data-i18n="timeline.t1">征稿启动</div>
+          <div class="tl-desc" data-i18n="timeline.x1"></div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-date" data-i18n="timeline.d2">2027 年 1 月</div>
+          <div class="tl-title" data-i18n="timeline.t2">投稿截止</div>
+          <div class="tl-desc" data-i18n="timeline.x2"></div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-date" data-i18n="timeline.d3">2027 年 2 月</div>
+          <div class="tl-title" data-i18n="timeline.t3">双盲评审</div>
+          <div class="tl-desc" data-i18n="timeline.x3"></div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-date" data-i18n="timeline.d4">2027 年 2 月下旬</div>
+          <div class="tl-title" data-i18n="timeline.t4">录用通知</div>
+          <div class="tl-desc" data-i18n="timeline.x4"></div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-date" data-i18n="timeline.d5">2027 年 3 月</div>
+          <div class="tl-title" data-i18n="timeline.t5">峰会召开</div>
+          <div class="tl-desc" data-i18n="timeline.x5"></div>
+        </div>
+      </div>
+      <div class="countdown" id="countdown">
+        <span class="cd-num" id="cdDays">—</span>
+        <span class="cd-label" data-i18n="timeline.countdown">天后开幕</span>
+      </div>
+      <p class="note" data-i18n="timeline.note"></p>
+    </div>
+  </section>
+
+  <section class="section" id="publication">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-num" data-i18n="pub.num">05 · 出版</span>
+        <h2 data-i18n="pub.title">成果出口</h2>
+      </div>
+      <p class="section-lead" data-i18n="pub.lead"></p>
+      <div class="grid g3">
+        <article class="card clickable" data-href="http://localhost:8080/index.php/hkys2027" role="link" tabindex="0">
+          <span class="track-tag">ISSN</span>
+          <h3 data-i18n="pub.j1">《Chinese Journal of Science and Engineering》</h3>
+          <p data-i18n="pub.j1.d"></p>
+        </article>
+        <article class="card clickable" data-href="http://localhost:8080/index.php/hkys2027" role="link" tabindex="0">
+          <span class="track-tag">ISSN</span>
+          <h3 data-i18n="pub.j2">《当代社会科学洞察》</h3>
+          <p data-i18n="pub.j2.d"></p>
+        </article>
+        <article class="card clickable" data-href="http://localhost:8080/index.php/hkys2027" role="link" tabindex="0">
+          <span class="track-tag">New</span>
+          <h3 data-i18n="pub.j3">《商业人工智能学报》</h3>
+          <p data-i18n="pub.j3.d"></p>
+        </article>
+      </div>
+      <p class="note" data-i18n="pub.note"></p>
+    </div>
+  </section>
+
+  <section class="section alt" id="committee">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-num" data-i18n="com.num">06 · 组织</span>
+        <h2 data-i18n="com.title">组织架构</h2>
+      </div>
+      <p class="section-lead" data-i18n="com.lead"></p>
+      <div class="org">
+        <div class="org-group">
+          <span class="org-label" data-i18n="com.g1">主办</span>
+          <div class="org-cards">
+            <a class="org-card host" href="https://jorrison.github.io/StillpointCapital/" target="_blank" rel="noopener"><span class="org-name" data-i18n="com.host"></span></a>
+          </div>
+        </div>
+        <div class="org-group">
+          <span class="org-label" data-i18n="com.g2">联合主办</span>
+          <div class="org-cards g3">
+            <a class="org-card" href="https://famalhaut04.github.io/CityUPedia/about.html" target="_blank" rel="noopener"><span class="org-name" data-i18n="com.co1"></span></a>
+            <a class="org-card" href="https://www.apaph.com/" target="_blank" rel="noopener"><span class="org-name" data-i18n="com.co2"></span></a>
+            <a class="org-card" href="https://jorrison.github.io/thinktank/" target="_blank" rel="noopener"><span class="org-name" data-i18n="com.co3"></span></a>
+          </div>
+        </div>
+        <div class="org-group">
+          <span class="org-label" data-i18n="com.g3">支持单位</span>
+          <div class="org-cards g2">
+            <a class="org-card" href="https://www.trae.cn/agent" target="_blank" rel="noopener"><span class="org-name" data-i18n="com.sup1"></span></a>
+            <a class="org-card" href="https://www.zhihu.com/signin?next=%2F" target="_blank" rel="noopener"><span class="org-name" data-i18n="com.sup2"></span></a>
+          </div>
+        </div>
+        <div class="org-group">
+          <span class="org-label" data-i18n="com.g4">主席</span>
+          <div class="org-cards g2">
+            <div class="org-card tbd">
+              <span class="org-role" data-i18n="com.r4">峰会主席</span>
+              <span class="org-name" data-i18n="com.tbd"></span>
+            </div>
+            <div class="org-card tbd">
+              <span class="org-role" data-i18n="com.r5">分论坛主席</span>
+              <span class="org-name" data-i18n="com.tbd"></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="fees">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-num" data-i18n="fees.num">07 · 注册费</span>
+        <h2 data-i18n="fees.title">注册费原则</h2>
+      </div>
+      <p class="section-lead" data-i18n="fees.lead"></p>
+      <div class="grid g3">
+        <div class="fee-card">
+          <div class="fee-label" data-i18n="fees.f1">学生报告人</div>
+          <div class="fee-price" data-i18n="fees.tbd">待定</div>
+          <p data-i18n="fees.d1"></p>
+        </div>
+        <div class="fee-card">
+          <div class="fee-label" data-i18n="fees.f2">非学生报告人</div>
+          <div class="fee-price" data-i18n="fees.tbd">待定</div>
+          <p data-i18n="fees.d2"></p>
+        </div>
+        <div class="fee-card">
+          <div class="fee-label" data-i18n="fees.f3">听众</div>
+          <div class="fee-price" data-i18n="fees.tbd">待定</div>
+          <p data-i18n="fees.d3"></p>
+        </div>
+      </div>
+      <p class="note" data-i18n="fees.note"></p>
+    </div>
+  </section>
+
+  <section class="section alt" id="ethics">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-num" data-i18n="eth.num">08 · 伦理</span>
+        <h2 data-i18n="eth.title">出版伦理</h2>
+      </div>
+      <p class="section-lead" data-i18n="eth.lead"></p>
+      <ul class="ethics-list">
+        <li data-i18n="eth.l1"></li>
+        <li data-i18n="eth.l2"></li>
+        <li data-i18n="eth.l3"></li>
+        <li data-i18n="eth.l4"></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="cta">
+    <div class="wrap cta-inner">
+      <div>
+        <h2 data-i18n="cta.title">现在提交你的论文</h2>
+        <p data-i18n="cta.desc"></p>
+      </div>
+      <div class="flex gap-10 wrapflex">
+        <a class="btn btn-primary" href="http://localhost:8080/index.php/hkys2027/submissions" data-i18n="cta.btn">开始投稿</a>
+        <a class="btn btn-light" href="templates/HKYS2027-Paper-Template.docx" download data-i18n="cta.btn2">查看投稿模板</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <h4 data-i18n="brand.cn">首届香港青年学者峰会</h4>
+          <p data-i18n="footer.about"></p>
+        </div>
+        <div>
+          <h4 data-i18n="footer.links">快速导航</h4>
+          <p><a href="#about" data-i18n="nav.about">定位</a></p>
+          <p><a href="#tracks" data-i18n="nav.tracks">分论坛</a></p>
+          <p><a href="http://localhost:8080/index.php/hkys2027/submissions" data-i18n="nav.submit">立即投稿</a></p>
+          <p><a href="http://localhost:8080/index.php/hkys2027/login" data-i18n="nav.login">登录 / 注册</a></p>
+          <p><a href="http://localhost:8080/index.php/index/admin" data-i18n="nav.admin">管理后台</a></p>
+        </div>
+        <div>
+          <h4 data-i18n="footer.contact">联络</h4>
+          <p data-i18n="footer.contactLine"></p>
+          <p data-i18n="footer.note"></p>
+        </div>
+      </div>
+      <div class="sep"></div>
+      <div class="footer-bottom">
+        <span data-i18n="footer.rights"></span>
+        <span>Stillpoint Capital (HK) · CityU CSSA · HK Asia-Pacific Academic Press</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/app.js"></script>
+  <script>
+    (function () {
+      const slides = Array.from(document.querySelectorAll('.hero-slide'));
+      const dots = Array.from(document.querySelectorAll('#heroDots button'));
+      if (slides.length) {
+        let idx = 0;
+        let timer = null;
+        const go = (next) => {
+          const target = ((next % slides.length) + slides.length) % slides.length;
+          if (target === idx) return;
+          slides[idx].classList.remove('is-active');
+          dots[idx].classList.remove('on');
+          idx = target;
+          slides[idx].classList.add('is-active');
+          dots[idx].classList.add('on');
+        };
+        const SLIDE_INTERVAL = 2500; // 每张停留时间（毫秒），2.5 秒
+        const play = () => {
+          clearInterval(timer);
+          timer = setInterval(() => go(idx + 1), SLIDE_INTERVAL);
+        };
+        dots.forEach((dot, i) =>
+          dot.addEventListener('click', () => {
+            go(i);
+            play();
+          })
+        );
+        const hero = document.getElementById('hero');
+        hero.addEventListener('mouseenter', () => clearInterval(timer));
+        hero.addEventListener('mouseleave', play);
+        document.addEventListener('visibilitychange', () => {
+          if (document.hidden) clearInterval(timer);
+          else play();
+        });
+        play();
+      }
+
+      document.querySelectorAll('[data-href]').forEach((card) => {
+        const arrow = document.createElement('span');
+        arrow.className = 'nav-arrow';
+        arrow.setAttribute('aria-hidden', 'true');
+        arrow.textContent = '→';
+        card.appendChild(arrow);
+
+        const jump = () => {
+          if (card.classList.contains('is-navigating')) return;
+          card.classList.add('is-navigating');
+          setTimeout(() => {
+            window.location.href = card.dataset.href;
+          }, 520);
+        };
+        card.addEventListener('click', jump);
+        card.addEventListener('keydown', (e) => {
+          if (e.key === 'Enter' || e.key === ' ') {
+            e.preventDefault();
+            jump();
+          }
+        });
+      });
+    })();
+  </script>
+  <script>
+    (function () {
+      // 时程自动推进：以香港时间的关键节点为准
+      const stages = [
+        new Date('2026-12-15T00:00:00+08:00'),
+        new Date('2027-01-31T23:59:00+08:00'),
+        new Date('2027-02-15T00:00:00+08:00'),
+        new Date('2027-02-25T00:00:00+08:00'),
+        new Date('2027-03-20T09:00:00+08:00'),
+      ];
+      const items = Array.from(document.querySelectorAll('.timeline .tl-item'));
+      const now = Date.now();
+      let current = 0;
+      stages.forEach((d, i) => {
+        if (now >= d.getTime()) current = i;
+      });
+      items.forEach((el, i) => {
+        el.classList.remove('now');
+        el.classList.toggle('done', i < current);
+        if (i === current) el.classList.add('now');
+      });
+
+      const daysEl = document.getElementById('cdDays');
+      if (daysEl) {
+        const summit = stages[stages.length - 1];
+        const paint = () => {
+          const diff = summit.getTime() - Date.now();
+          daysEl.textContent = String(Math.max(0, Math.ceil(diff / 86400000)));
+        };
+        paint();
+        setInterval(paint, 60000);
+      }
+    })();
+  </script>
+  <script>
+    (function () {
+      if (!('IntersectionObserver' in window)) return;
+      const targets = document.querySelectorAll('.section > .wrap, .cta > .wrap');
+      const io = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (!entry.isIntersecting) return;
+            entry.target.classList.add('in');
+            io.unobserve(entry.target);
+          });
+        },
+        { rootMargin: '-6% 0px -10% 0px', threshold: 0.05 }
+      );
+      targets.forEach((el) => {
+        el.classList.add('reveal');
+        if (el.getBoundingClientRect().top < window.innerHeight * 1.6) {
+          el.classList.add('in');
+        } else {
+          io.observe(el);
+        }
+      });
+    })();
+  </script>
+  <script>
+    (function () {
+      // 一次滚轮 = 翻一整屏
+      const pages = Array.from(document.querySelectorAll('.hero, .section, .cta, .site-footer'));
+      if (!pages.length) return;
+      if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+
+      let lock = false;
+      const indexAt = () => {
+        const probe = window.scrollY + window.innerHeight * 0.35;
+        let idx = 0;
+        pages.forEach((p, i) => {
+          if (p.offsetTop <= probe) idx = i;
+        });
+        return idx;
+      };
+      const goTo = (dir) => {
+        const vh = window.innerHeight;
+        const idx = indexAt();
+        const cur = pages[idx];
+        const rect = cur.getBoundingClientRect();
+        let top = null;
+        if (dir > 0) {
+          // 当前页还有没露出来的内容，先把剩下的滚出来
+          if (rect.bottom > vh + 12) {
+            top = window.scrollY + Math.min(vh - 80, rect.bottom - vh);
+          } else if (idx < pages.length - 1) {
+            top = pages[idx + 1].offsetTop;
+          }
+        } else if (rect.top < -12) {
+          top = window.scrollY + Math.max(-(vh - 80), rect.top);
+        } else if (idx > 0) {
+          top = pages[idx - 1].offsetTop;
+        }
+        if (top === null) return;
+        lock = true;
+        window.scrollTo({ top: Math.max(0, top), behavior: 'smooth' });
+        setTimeout(() => { lock = false; }, 720);
+      };
+      window.addEventListener('wheel', (e) => {
+        if (e.ctrlKey || e.metaKey) return;
+        if (Math.abs(e.deltaY) < 6) return;
+        e.preventDefault();
+        if (lock) return;
+        goTo(e.deltaY > 0 ? 1 : -1);
+      }, { passive: false });
+    })();
+  </script>
+  <script>
+    (function () {
+      // 线上环境把本机 OJS 地址改为同域相对路径
+      if (['localhost', '127.0.0.1'].indexOf(location.hostname) !== -1) return;
+      document
+        .querySelectorAll('[href^="http://localhost:8080"], [data-href^="http://localhost:8080"]')
+        .forEach(function (el) {
+          var v = el.getAttribute('href') || el.getAttribute('data-href') || '';
+          var p = v.replace('http://localhost:8080', '');
+          if (el.hasAttribute('href')) el.setAttribute('href', p);
+          else el.setAttribute('data-href', p);
+        });
+    })();
+  </script>
+</body>
+</html>
