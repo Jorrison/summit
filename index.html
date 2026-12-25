@@ -179,11 +179,9 @@
     <div class="wrap video-grid">
       <div class="video-holder">
         <div class="video-frame" id="videoFrame">
-          <span class="video-badge">16 : 9</span>
-          <div class="video-placeholder" id="videoPlaceholder">
-            <span class="play-dot">▶</span>
-            <p data-i18n="video.pending">峰会短片正在剪辑，上线后替换此处</p>
-          </div>
+          <video id="summitVideo" controls playsinline preload="metadata" poster="assets/img/hk-harbour.jpg">
+            <source src="assets/video/summit.mp4" type="video/mp4" />
+          </video>
         </div>
       </div>
       <div class="video-copy">
