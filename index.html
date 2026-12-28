@@ -309,26 +309,26 @@
       <div class="timeline">
         <div class="tl-item now">
           <div class="tl-date" data-i18n="timeline.d1">2026 年 12 月</div>
-          <div class="tl-title" data-i18n="timeline.t1">征稿启动</div>
+          <div class="tl-title" data-i18n="timeline.t1">第一轮征稿启动</div>
           <div class="tl-desc" data-i18n="timeline.x1"></div>
         </div>
         <div class="tl-item">
           <div class="tl-date" data-i18n="timeline.d2">2027 年 1 月</div>
-          <div class="tl-title" data-i18n="timeline.t2">投稿截止</div>
+          <div class="tl-title" data-i18n="timeline.t2">第一轮评审 · 首批录用</div>
           <div class="tl-desc" data-i18n="timeline.x2"></div>
         </div>
         <div class="tl-item">
           <div class="tl-date" data-i18n="timeline.d3">2027 年 2 月</div>
-          <div class="tl-title" data-i18n="timeline.t3">双盲评审</div>
+          <div class="tl-title" data-i18n="timeline.t3">第二轮评审 · 第二批录用</div>
           <div class="tl-desc" data-i18n="timeline.x3"></div>
         </div>
         <div class="tl-item">
-          <div class="tl-date" data-i18n="timeline.d4">2027 年 2 月下旬</div>
-          <div class="tl-title" data-i18n="timeline.t4">录用通知</div>
+          <div class="tl-date" data-i18n="timeline.d4">2027 年 3 月 10 日</div>
+          <div class="tl-title" data-i18n="timeline.t4">投稿截止 · 末轮审稿</div>
           <div class="tl-desc" data-i18n="timeline.x4"></div>
         </div>
         <div class="tl-item">
-          <div class="tl-date" data-i18n="timeline.d5">2027 年 3 月</div>
+          <div class="tl-date" data-i18n="timeline.d5">2027 年 3 月 20 日</div>
           <div class="tl-title" data-i18n="timeline.t5">峰会召开</div>
           <div class="tl-desc" data-i18n="timeline.x5"></div>
         </div>
@@ -337,7 +337,6 @@
         <span class="cd-num" id="cdDays">—</span>
         <span class="cd-label" data-i18n="timeline.countdown">天后开幕</span>
       </div>
-      <p class="note" data-i18n="timeline.note"></p>
     </div>
   </section>
 
@@ -349,20 +348,31 @@
       </div>
       <p class="section-lead" data-i18n="pub.lead"></p>
       <div class="grid g3">
-        <article class="card">
-          <span class="track-tag">ISSN</span>
-          <h3 data-i18n="pub.j1">《Chinese Journal of Science and Engineering》</h3>
-          <p data-i18n="pub.j1.d"></p>
+        <article class="card journal-card">
+          <img class="journal-cover" src="assets/img/covers/j1.jpg" alt="《Chinese Journal of Science and Engineering》封面" loading="lazy" />
+          <div class="journal-body">
+            <span class="track-tag" data-i18n="pub.tag.indexed">维普收录</span>
+            <h3 data-i18n="pub.j1">《Chinese Journal of Science and Engineering》</h3>
+            <p class="journal-issn" data-i18n="pub.j1.issn"></p>
+            <p data-i18n="pub.j1.d"></p>
+          </div>
         </article>
-        <article class="card">
-          <span class="track-tag">ISSN</span>
-          <h3 data-i18n="pub.j2">《当代社会科学洞察》</h3>
-          <p data-i18n="pub.j2.d"></p>
+        <article class="card journal-card">
+          <img class="journal-cover" src="assets/img/covers/j2.jpg" alt="《当代社会科学洞察》封面" loading="lazy" />
+          <div class="journal-body">
+            <span class="track-tag" data-i18n="pub.tag.indexed">维普收录</span>
+            <h3 data-i18n="pub.j2">《当代社会科学洞察》</h3>
+            <p class="journal-issn" data-i18n="pub.j2.issn"></p>
+            <p data-i18n="pub.j2.d"></p>
+          </div>
         </article>
-        <article class="card">
-          <span class="track-tag">New</span>
-          <h3 data-i18n="pub.j3">《商业人工智能学报》</h3>
-          <p data-i18n="pub.j3.d"></p>
+        <article class="card journal-card">
+          <img class="journal-cover" src="assets/img/covers/j3.jpg" alt="《商业人工智能学报》封面" loading="lazy" />
+          <div class="journal-body">
+            <span class="track-tag">NEW</span>
+            <h3 data-i18n="pub.j3">《商业人工智能学报》</h3>
+            <p data-i18n="pub.j3.d"></p>
+          </div>
         </article>
       </div>
       <p class="note" data-i18n="pub.note"></p>
@@ -598,9 +608,9 @@
       // 时程自动推进：以香港时间的关键节点为准
       const stages = [
         new Date('2026-12-15T00:00:00+08:00'),
-        new Date('2027-01-31T23:59:00+08:00'),
-        new Date('2027-02-15T00:00:00+08:00'),
+        new Date('2027-01-25T00:00:00+08:00'),
         new Date('2027-02-25T00:00:00+08:00'),
+        new Date('2027-03-10T23:59:00+08:00'),
         new Date('2027-03-20T09:00:00+08:00'),
       ];
       const items = Array.from(document.querySelectorAll('.timeline .tl-item'));
