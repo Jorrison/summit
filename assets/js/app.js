@@ -114,7 +114,7 @@
       'types.c3.d': '已发表论文的再报告，仅进入议程，不列入正式投稿与评奖。',
       'types.awards.t': '奖项',
       'types.awards.d': '设青年学者最佳论文奖 4 名（分论坛 A、B 各 2 名，可视情况增减），颁发电子版与纸质奖状，不设奖金；主会场展示自动获得峰会最佳论文奖。',
-      'types.note': '投稿一律通过本站「投稿」入口在线提交 Word 格式稿件，作者信息与稿件正文分开保存，以支持双盲评审。',
+      'types.note': '投稿统一通过 Microsoft CMT 在线提交 Word 格式稿件。作者信息与稿件正文分开填写，以支持双盲评审；提交前请先用 Microsoft、Google 或 ORCID 账号登录 CMT。',
 
       'timeline.num': '04 · 时程',
       'timeline.title': '拟定时程',
@@ -124,7 +124,7 @@
       'timeline.x1': '开放投稿系统，发布征稿通知与模板。',
       'timeline.d2': '2027 年 1 月',
       'timeline.t2': '投稿截止',
-      'timeline.x2': '分批进入初审，作者可在后台查看进度。',
+      'timeline.x2': '投稿截止后分批进入初审，作者可在 CMT 查看进度与决定。',
       'timeline.d3': '2027 年 2 月',
       'timeline.t3': '双盲评审',
       'timeline.x3': '每稿分派两名审稿人，给出评分与意见。',
@@ -169,7 +169,7 @@
 
       'fees.num': '07 · 注册费',
       'fees.title': '注册费原则',
-      'fees.lead': '注册费仅用于覆盖打印与茶歇等会务成本，与版面费严格分开。价格待定，先定结构。',
+      'fees.lead': '注册费仅用于覆盖打印与茶歇等会务成本，与版面费严格分开。收费标准待定，收款统一汇入主办方对公账户。',
       'fees.f1': '学生报告人',
       'fees.f2': '非学生报告人',
       'fees.f3': '听众',
@@ -178,6 +178,7 @@
       'fees.d2': '会议服务费，不含期刊版面费。',
       'fees.d3': '顾问、审稿人与志愿者免注册费。',
       'fees.note': '退款政策：录用后 7 日内可退 80%，会前 3 日不退。参会费不包含版面费；特刊如收费，将在邀请函中单独披露。',
+      'fees.pay': '缴费方式：录用通知发出后 7 日内，通过银行转账汇入峰会主办方对公账户，户名、账号与开户行随录用通知一并提供。转账请在附言注明稿件编号，并将汇款回单发送至 secretariat@hkys.org，我们将在 3 个工作日内回复确认。',
 
       'eth.num': '08 · 伦理',
       'eth.title': '出版伦理',
@@ -485,7 +486,7 @@
       'types.c3.d': 'Re-presentation of published work; programme only, not counted as a submission or award entry.',
       'types.awards.t': 'Awards',
       'types.awards.d': 'Four Best Young Scholar Paper Awards (two per track, adjustable), issued as electronic and printed certificates without cash prizes; main-hall presenters are eligible for the Summit Best Paper Award.',
-      'types.note': 'All submissions go through the online portal as Word documents. Author details are stored separately from the manuscript to support double-blind review.',
+      'types.note': 'All submissions go through Microsoft CMT as Word documents. Author details are kept separate from the manuscript to support double-blind review. Sign in to CMT with a Microsoft, Google or ORCID account before submitting.',
 
       'timeline.num': '04 · Timeline',
       'timeline.title': 'Tentative timeline',
@@ -495,7 +496,7 @@
       'timeline.x1': 'Submission system opens; call and template released.',
       'timeline.d2': 'January 2027',
       'timeline.t2': 'Submission deadline',
-      'timeline.x2': 'Initial screening begins; authors track progress online.',
+      'timeline.x2': 'Initial screening begins after the deadline; authors track progress and decisions in CMT.',
       'timeline.d3': 'February 2027',
       'timeline.t3': 'Double-blind review',
       'timeline.x3': 'Two reviewers per paper, each providing scores and comments.',
@@ -540,7 +541,7 @@
 
       'fees.num': '07 · Fees',
       'fees.title': 'Registration fees',
-      'fees.lead': 'Registration fees cover venue costs such as printing and refreshments only, and are strictly separate from article processing charges. Amounts to be confirmed.',
+      'fees.lead': 'Registration fees cover venue costs such as printing and refreshments only, and are strictly separate from article processing charges. Amounts are to be confirmed; all payments are collected through the corporate bank account of the organiser.',
       'fees.f1': 'Student presenter',
       'fees.f2': 'Non-student presenter',
       'fees.f3': 'Attendee',
@@ -549,6 +550,7 @@
       'fees.d2': 'Conference service fee; article processing charges excluded.',
       'fees.d3': 'Advisors, reviewers and volunteers are exempt.',
       'fees.note': 'Refunds: 80% refundable within 7 days of acceptance; no refund within 3 days of the summit. Registration does not include article processing charges; any special-issue fee will be disclosed separately in the invitation.',
+      'fees.pay': 'Payment: within 7 days of acceptance, transfer the fee to the corporate bank account of the summit organiser; account name, number and bank are provided with the acceptance letter. Quote your submission ID in the payment reference, then email the remittance slip to secretariat@hkys.org. Receipt is confirmed within three working days.',
 
       'eth.num': '08 · Ethics',
       'eth.title': 'Publication ethics',

@@ -238,6 +238,18 @@ img { max-width: 100%; }
   font-size: 13px; color: var(--muted); line-height: 1.6;
   border-left: 0; padding: 0;
 }
+.note.pay-note {
+  margin: 16px auto 0;
+  max-width: 760px;
+  padding: 16px 20px;
+  text-align: left;
+  font-size: 13px;
+  color: var(--ink-2);
+  line-height: 1.65;
+  background: var(--bg-alt);
+  border-radius: var(--radius-sm);
+}
+.section.alt .note.pay-note { background: #fff; }
 
 /* ---------------- 组织架构 ---------------- */
 .rows { border-top: 1px solid var(--line-soft); margin: 0 auto; max-width: 880px; }
