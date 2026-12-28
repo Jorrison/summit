@@ -1261,6 +1261,34 @@ html { scroll-snap-type: none; }
 .org-card.tbd { background: #fafafa; border-style: dashed; }
 .org-card.tbd .org-name { color: var(--muted); font-weight: 400; }
 
+/* ---------------- 合作单位 logo 横向滚动带 ---------------- */
+.logo-marquee { margin-top: 46px; }
+.logo-marquee-title {
+  margin: 0 0 16px;
+  font-size: 11.5px;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.logo-viewport {
+  overflow: hidden;
+  -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 6%, #000 94%, transparent 100%);
+  mask-image: linear-gradient(90deg, transparent 0, #000 6%, #000 94%, transparent 100%);
+}
+.logo-track { display: flex; width: max-content; animation: logoScroll 40s linear infinite; }
+.logo-viewport:hover .logo-track { animation-play-state: paused; }
+.logo-set { display: flex; align-items: center; gap: 58px; padding-right: 58px; flex-shrink: 0; }
+.logo-set img { height: 34px; width: auto; max-width: 150px; object-fit: contain; }
+.logo-set img.wide { height: 23px; max-width: 250px; }
+.logo-set img.tall { height: 42px; max-width: 130px; }
+@keyframes logoScroll {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .logo-track { animation: none; }
+}
+
 @media (max-width: 860px) {
   .org-group { grid-template-columns: 1fr; gap: 6px; }
   .org-label { padding-top: 0; }
@@ -1567,4 +1595,9 @@ a.org-card .org-name::after { transform-origin: left center; }
   .hero-bg::after {
     background: linear-gradient(180deg, rgba(6,8,12,0.5) 0%, rgba(6,8,12,0.26) 52%, rgba(6,8,12,0.72) 100%) !important;
   }
+  .logo-marquee { margin-top: 32px; }
+  .logo-set { gap: 36px; padding-right: 36px; }
+  .logo-set img { height: 22px; max-width: 100px; }
+  .logo-set img.wide { height: 15px; max-width: 130px; }
+  .logo-set img.tall { height: 28px; max-width: 84px; }
 }
