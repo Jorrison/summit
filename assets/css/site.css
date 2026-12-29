@@ -1750,12 +1750,18 @@ a.org-card .org-name::after { transform-origin: left center; }
 }
 .journal-mini .journal-issn { font-size: 11px; color: var(--muted); }
 .mini-tpl {
-  display: inline-block;
-  margin-top: 6px;
-  font-size: 11.5px;
+  display: inline-flex;
+  align-items: center;
+  margin-top: 8px;
+  padding: 6px 13px;
+  font-size: 12px;
+  font-weight: 500;
   color: var(--blue);
+  background: rgba(0, 113, 227, 0.08);
+  border: 1px solid rgba(0, 113, 227, 0.24);
+  border-radius: 980px;
 }
-.mini-tpl:hover { text-decoration: underline; }
+.mini-tpl:hover { background: rgba(0, 113, 227, 0.14); text-decoration: none; }
 
 /* 注册费：作者与观众两类并列 */
 .fee-split { margin-top: 24px; align-items: stretch; }
@@ -1787,6 +1793,12 @@ a.org-card .org-name::after { transform-origin: left center; }
 }
 .fee-split .fee-free { margin: 4px 0 0; }
 .fee-split .fee-free-num { font-size: clamp(52px, 6vw, 84px); }
+#fees .pay-note {
+  max-width: none;
+  width: 100%;
+  margin: 18px 0 0;
+  text-align: left;
+}
 
 /* 投稿类型：白底页上给卡片浅灰底，形成整齐三列 */
 #types .card { background: var(--bg-alt); border-color: transparent; }
