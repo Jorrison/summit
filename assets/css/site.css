@@ -155,7 +155,7 @@ img { max-width: 100%; }
 }
 .hero-actions { display: flex; gap: 14px; justify-content: center; margin-top: 34px; flex-wrap: wrap; }
 .hero-meta {
-  display: grid; grid-template-columns: repeat(4, minmax(0, 1fr));
+  display: grid; grid-template-columns: 1fr 1.5fr 1fr 0.9fr;
   gap: 1px; margin: 72px auto 0; max-width: 900px;
   border-top: 1px solid var(--line-soft);
 }
