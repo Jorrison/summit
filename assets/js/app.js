@@ -138,7 +138,7 @@
 
       'pub.num': '05 · 出版',
       'pub.title': '成果出口',
-      'pub.lead': '峰会与联合主办出版社的两本维普收录期刊及一本新创刊物衔接，录用稿件在作者同意后进入特刊流程。',
+      'pub.lead': '本届峰会录用的论文统一转入《商业人工智能学报》出版；另两本为合作刊物，欢迎作者另行投稿，不参与本届峰会的论文发表。',
       'pub.j1': '《Chinese Journal of Science and Engineering》',
       'pub.tag.indexed': '维普收录',
       'pub.j1.issn': 'Print ISSN 3107-0841 · Online ISSN 3106-4132',
@@ -148,7 +148,8 @@
       'pub.j2.d': '维普收录双 ISSN 期刊，接收分论坛 B 相关方向稿件。',
       'pub.j3': '《商业人工智能学报》',
       'pub.j3.sub': '本届峰会重点推出',
-      'pub.j3.d': '本次峰会同期推动创刊，投稿时可勾选是否愿意转入该刊评审流程。',
+      'pub.j3.d': '本次会议论文将会转入本刊出版。',
+      'pub.partner': '以下两本为峰会合作刊物，欢迎作者另行投稿；它们不参与本届峰会的论文发表。',
       'pub.note': '会议再报告允许；进入特刊的稿件须未在其他期刊发表，并遵循双盲与出版伦理要求。',
 
       'com.num': '06 · 组织',
@@ -183,7 +184,7 @@
       'fees.d2': '会议服务费，不含期刊版面费。',
       'fees.d3': '顾问、审稿人与志愿者免注册费。',
       'fees.note': '退款政策：录用后 7 日内可退 80%，会前 3 日不退。参会费不包含版面费；特刊如收费，将在邀请函中单独披露。',
-      'fees.pay': '版面费缴纳：录用通知发出后 7 日内，转账至主办方指定的大陆对公账户，户名、账号与开户行随录用通知一并提供。转账请在附言注明稿件编号，并将汇款回单发送至 secretariat@hkys.org，我们将在 3 个工作日内回复确认。',
+      'fees.pay': '版面费缴纳：录用通知发出后 7 日内，转账至主办方指定的大陆对公账户，户名、账号与开户行随录用通知一并提供。转账请在附言注明稿件编号，并将汇款回单发送至 zeyu-editor@apaph.com，我们将在 3 个工作日内回复确认。',
 
       'eth.num': '08 · 伦理',
       'eth.title': '出版伦理',
@@ -515,7 +516,7 @@
 
       'pub.num': '05 · Publication',
       'pub.title': 'Publication outlets',
-      'pub.lead': 'Accepted papers may, with author consent, enter the special-issue process of two indexed journals and one newly launched title.',
+      'pub.lead': 'Papers accepted by this summit are published in the Journal of Business Artificial Intelligence. The other two journals are partner outlets that welcome separate submissions; they do not publish papers from this summit.',
       'pub.j1': 'Chinese Journal of Science and Engineering',
       'pub.tag.indexed': 'Indexed in VIP',
       'pub.j1.issn': 'Print ISSN 3107-0841 · Online ISSN 3106-4132',
@@ -525,7 +526,8 @@
       'pub.j2.d': 'Dual-ISSN journal indexed by VIP, receiving Track 2 submissions.',
       'pub.j3': 'Journal of Business Artificial Intelligence',
       'pub.j3.sub': 'Flagship outlet of this summit',
-      'pub.j3.d': 'A new title launched alongside the summit; authors may opt into its review process at submission.',
+      'pub.j3.d': 'Papers presented at this summit will be transferred to this journal for publication.',
+      'pub.partner': 'The two journals below are partner outlets of the summit. Authors are welcome to submit to them separately; they do not publish papers from this summit.',
       'pub.note': 'Conference re-presentation is allowed; special-issue papers must not be published elsewhere and follow double-blind and publication-ethics requirements.',
 
       'com.num': '06 · Committee',
@@ -560,7 +562,7 @@
       'fees.d2': 'Conference service fee; article processing charges excluded.',
       'fees.d3': 'Advisors, reviewers and volunteers are exempt.',
       'fees.note': 'Refunds: 80% refundable within 7 days of acceptance; no refund within 3 days of the summit. Registration does not include article processing charges; any special-issue fee will be disclosed separately in the invitation.',
-      'fees.pay': 'Payment of the article processing charge: within 7 days of acceptance, transfer the amount to the designated mainland China corporate bank account of the organiser; account name, number and bank are provided with the acceptance letter. Quote your submission ID in the payment reference, then email the remittance slip to secretariat@hkys.org. Receipt is confirmed within three working days.',
+      'fees.pay': 'Payment of the article processing charge: within 7 days of acceptance, transfer the amount to the designated mainland China corporate bank account of the organiser; account name, number and bank are provided with the acceptance letter. Quote your submission ID in the payment reference, then email the remittance slip to zeyu-editor@apaph.com. Receipt is confirmed within three working days.',
 
       'eth.num': '08 · Ethics',
       'eth.title': 'Publication ethics',
