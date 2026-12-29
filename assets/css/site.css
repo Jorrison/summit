@@ -1293,6 +1293,7 @@ html { scroll-snap-type: none; }
 .logo-set img { height: 34px; width: auto; max-width: 150px; object-fit: contain; }
 .logo-set img.wide { height: 23px; max-width: 250px; }
 .logo-set img.tall { height: 42px; max-width: 130px; }
+.logo-set img.wordmark { height: 26px; max-width: 190px; }
 @keyframes logoScroll {
   from { transform: translateX(0); }
   to { transform: translateX(-50%); }
@@ -1612,6 +1613,7 @@ a.org-card .org-name::after { transform-origin: left center; }
   .logo-set img { height: 22px; max-width: 100px; }
   .logo-set img.wide { height: 15px; max-width: 130px; }
   .logo-set img.tall { height: 28px; max-width: 84px; }
+  .logo-set img.wordmark { height: 18px; max-width: 130px; }
   .journal-card.featured { flex-direction: column; align-items: stretch; gap: 18px; padding: 22px; }
   .journal-card.featured .journal-cover { align-self: center; max-height: 240px; }
   .journal-card.featured h3 { font-size: 19px; }
