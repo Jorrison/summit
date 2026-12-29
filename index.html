@@ -7,7 +7,7 @@
   <meta name="description" content="首届香港青年学者峰会（Inaugural Hong Kong Young Scholars Summit 2027）官方投稿与评审系统。2027 年 3 月于香港举行，主题为智能系统与可持续未来。" />
   <link rel="icon" type="image/png" href="favicon.png" />
   <link rel="apple-touch-icon" href="favicon.png" />
-  <link rel="stylesheet" href="assets/css/site.css" />
+  <link rel="stylesheet" href="assets/css/site.css?v=20261229" />
 </head>
 <body>
   <header class="site-header">
@@ -257,9 +257,9 @@
         </article>
       </div>
       <div class="band">
-        <span class="band-tag" data-i18n="tracks.main.tag">Main Hall</span>
+        <span class="band-tag" data-i18n="tracks.main.tag">主会场</span>
         <div>
-          <h3 class="mb-0" data-i18n="tracks.main.title">主会场：PPt 展示与在研成果报告</h3>
+          <h3 class="mb-0" data-i18n="tracks.main.title">PPt 展示与研究成果报告</h3>
           <p data-i18n="tracks.main.desc"></p>
         </div>
       </div>
@@ -272,7 +272,6 @@
         <span class="section-num" data-i18n="types.num">03 · 投稿</span>
         <h2 data-i18n="types.title">投稿类型与奖项</h2>
       </div>
-      <p class="section-lead" data-i18n="types.lead"></p>
       <div class="grid g3">
         <article class="card">
           <span class="card-num">A</span>
@@ -352,24 +351,22 @@
             <p data-i18n="pub.j3.d"></p>
           </div>
         </article>
-        <article class="card journal-card muted">
-          <img class="journal-cover" src="assets/img/covers/j1.jpg" alt="《Chinese Journal of Science and Engineering》封面" loading="lazy" />
-          <div class="journal-body">
-            <span class="track-tag" data-i18n="pub.tag.indexed">维普收录</span>
-            <h3 data-i18n="pub.j1">《Chinese Journal of Science and Engineering》</h3>
-            <p class="journal-issn" data-i18n="pub.j1.issn"></p>
-            <p data-i18n="pub.j1.d"></p>
-          </div>
-        </article>
-        <article class="card journal-card muted">
-          <img class="journal-cover" src="assets/img/covers/j2.jpg" alt="《当代社会科学洞察》封面" loading="lazy" />
-          <div class="journal-body">
-            <span class="track-tag" data-i18n="pub.tag.indexed">维普收录</span>
-            <h3 data-i18n="pub.j2">《当代社会科学洞察》</h3>
-            <p class="journal-issn" data-i18n="pub.j2.issn"></p>
-            <p data-i18n="pub.j2.d"></p>
-          </div>
-        </article>
+        <div class="journals-side">
+          <article class="journal-mini">
+            <img src="assets/img/covers/j1.jpg" alt="《Chinese Journal of Science and Engineering》封面" loading="lazy" />
+            <div>
+              <h4 data-i18n="pub.j1">《Chinese Journal of Science and Engineering》</h4>
+              <p class="journal-issn" data-i18n="pub.j1.issn"></p>
+            </div>
+          </article>
+          <article class="journal-mini">
+            <img src="assets/img/covers/j2.jpg" alt="《当代社会科学洞察》封面" loading="lazy" />
+            <div>
+              <h4 data-i18n="pub.j2">《当代社会科学洞察》</h4>
+              <p class="journal-issn" data-i18n="pub.j2.issn"></p>
+            </div>
+          </article>
+        </div>
       </div>
     </div>
   </section>
@@ -534,7 +531,7 @@
     </div>
   </footer>
 
-  <script src="assets/js/app.js"></script>
+  <script src="assets/js/app.js?v=20261229"></script>
   <script>
     (function () {
       const slides = Array.from(document.querySelectorAll('.hero-slide'));

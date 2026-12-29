@@ -99,8 +99,8 @@
       'tracks.b.cn': '人工智能时代下的社会、市场与治理',
       'tracks.b.scope': '管理、经济、教育、传播、公共治理、消费者与组织行为等。',
       'tracks.b.journal': '对接《商业人工智能学报》与《当代社会科学洞察》。',
-      'tracks.main.tag': 'Main Hall',
-      'tracks.main.title': '主会场：PPt 展示与在研成果报告',
+      'tracks.main.tag': '主会场',
+      'tracks.main.title': 'PPt 展示与研究成果报告',
       'tracks.main.desc': '对于更为自信的作者，推荐在分论坛之前的主会场公开报告与展示，预计接收 3–5 篇。主会场展示自动获得峰会最佳论文奖候选资格。',
 
       'types.num': '03 · 投稿',
@@ -477,7 +477,7 @@
       'tracks.b.scope': 'Management, economics, education, communication, public governance, consumer and organisational behaviour.',
       'tracks.b.journal': 'Linked to the Journal of Business Artificial Intelligence and Contemporary Social Science Insights.',
       'tracks.main.tag': 'Main Hall',
-      'tracks.main.title': 'Main hall: PPT showcase and work-in-progress reports',
+      'tracks.main.title': 'PPT showcase and research reports',
       'tracks.main.desc': 'More confident authors are invited to present in the main hall before the parallel tracks; 3–5 papers are expected. Main-hall presentations are automatically eligible for the Best Paper Award.',
 
       'types.num': '03 · Submission',
