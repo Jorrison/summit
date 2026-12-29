@@ -1749,6 +1749,44 @@ a.org-card .org-name::after { transform-origin: left center; }
   color: var(--ink-2);
 }
 .journal-mini .journal-issn { font-size: 11px; color: var(--muted); }
+.mini-tpl {
+  display: inline-block;
+  margin-top: 6px;
+  font-size: 11.5px;
+  color: var(--blue);
+}
+.mini-tpl:hover { text-decoration: underline; }
+
+/* 注册费：作者与观众两类并列 */
+.fee-split { margin-top: 24px; align-items: stretch; }
+.fee-split .fee-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 8px;
+  padding: 32px 26px 28px;
+  background: #fff;
+  border: 1px solid var(--line-soft);
+  border-radius: var(--radius);
+}
+.fee-split .fee-card p { margin: 6px 0 0; font-size: 13.5px; color: var(--ink-3); line-height: 1.6; }
+.fee-badge {
+  font-size: 11.5px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  color: var(--blue);
+  background: rgba(0, 113, 227, 0.1);
+  padding: 5px 12px;
+  border-radius: 980px;
+}
+.fee-author {
+  border: 1px solid rgba(0, 113, 227, 0.28);
+  box-shadow: 0 16px 38px rgba(0, 113, 227, 0.12);
+  background: linear-gradient(180deg, #ffffff 0%, #f7fbff 100%);
+}
+.fee-split .fee-free { margin: 4px 0 0; }
+.fee-split .fee-free-num { font-size: clamp(52px, 6vw, 84px); }
 
 /* 投稿类型：白底页上给卡片浅灰底，形成整齐三列 */
 #types .card { background: var(--bg-alt); border-color: transparent; }

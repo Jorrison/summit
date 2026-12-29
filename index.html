@@ -358,6 +358,7 @@
             <div>
               <h4 data-i18n="pub.j1">《Chinese Journal of Science and Engineering》</h4>
               <p class="journal-issn" data-i18n="pub.j1.issn"></p>
+              <a class="mini-tpl" href="templates/CJSE-Submission-Template.docx" download data-i18n="pub.tpl">下载投稿模板</a>
             </div>
           </article>
           <article class="journal-mini">
@@ -365,6 +366,7 @@
             <div>
               <h4 data-i18n="pub.j2">《当代社会科学洞察》</h4>
               <p class="journal-issn" data-i18n="pub.j2.issn"></p>
+              <a class="mini-tpl" href="templates/CSSI-Submission-Template.docx" download data-i18n="pub.tpl">下载投稿模板</a>
             </div>
           </article>
         </div>
@@ -454,9 +456,23 @@
         <h2 data-i18n="fees.title">注册费原则</h2>
       </div>
       <p class="section-lead" data-i18n="fees.lead"></p>
-      <div class="fee-free">
-        <span class="fee-free-num" data-i18n="fees.free">¥0</span>
-        <span class="fee-free-label" data-i18n="fees.freeLabel">注册费</span>
+      <div class="grid g2 fee-split">
+        <div class="fee-card fee-author">
+          <span class="fee-badge" data-i18n="fees.authorTag">投稿作者</span>
+          <div class="fee-free">
+            <span class="fee-free-num" data-i18n="fees.free">¥0</span>
+            <span class="fee-free-label" data-i18n="fees.freeLabel">注册费</span>
+          </div>
+          <p data-i18n="fees.authorDesc"></p>
+        </div>
+        <div class="fee-card fee-attendee">
+          <span class="fee-badge" data-i18n="fees.attendeeTag">观众</span>
+          <div class="fee-free">
+            <span class="fee-free-num" data-i18n="fees.attendeeNum">¥50</span>
+            <span class="fee-free-label" data-i18n="fees.attendeeUnit">人民币／人</span>
+          </div>
+          <p data-i18n="fees.attendeeDesc"></p>
+        </div>
       </div>
       <p class="note pay-note" data-i18n="fees.pay"></p>
     </div>
