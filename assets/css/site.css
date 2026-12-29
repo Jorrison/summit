@@ -771,7 +771,7 @@ html[lang="en"] .hero-title .line.en { font-size: clamp(15px, 1.5vw, 19px); }
 .hero-dots button { background: rgba(255, 255, 255, 0.42); }
 .hero-dots button.on { background: #ffffff; }
 
-.hero-foot { position: relative; z-index: 3; }
+.hero-foot { position: relative; z-index: 6; }
 .hero-actions .btn-ghost {
   background: rgba(255, 255, 255, 0.12);
   color: #fff;
@@ -1800,6 +1800,60 @@ a.org-card .org-name::after { transform-origin: left center; }
   width: 100%;
   margin: 18px 0 0;
   text-align: left;
+}
+
+/* 投稿须知：悬停或点击展开说明气泡 */
+.tips-wrap { position: relative; display: inline-flex; }
+.tips-btn { min-width: 150px; cursor: pointer; font-family: inherit; }
+.tips-pop {
+  position: absolute;
+  left: 50%;
+  bottom: calc(100% + 14px);
+  transform: translate(-50%, 6px);
+  width: 470px;
+  max-width: 86vw;
+  padding: 20px 22px;
+  background: #fff;
+  color: var(--ink);
+  border-radius: 16px;
+  box-shadow: 0 22px 60px rgba(0, 0, 0, 0.32);
+  font-size: 13px;
+  line-height: 1.75;
+  letter-spacing: 0;
+  text-align: left;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition: opacity 0.22s ease, transform 0.22s ease, visibility 0.22s ease;
+  z-index: 50;
+}
+.tips-pop p { margin: 0; }
+.tips-pop strong { font-weight: 600; color: #0b1a2b; }
+.tips-wrap:hover .tips-pop,
+.tips-wrap:focus-within .tips-pop,
+.tips-wrap.is-open .tips-pop {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+  transform: translate(-50%, 0);
+}
+@media (max-width: 860px) {
+  .tips-wrap { width: 100%; }
+  .tips-btn { width: 100%; min-width: 0; }
+  .tips-pop {
+    left: 0;
+    right: 0;
+    top: calc(100% + 10px);
+    bottom: auto;
+    width: auto;
+    max-width: none;
+    transform: translate(0, 6px);
+    font-size: 12.5px;
+    padding: 16px 18px;
+  }
+  .tips-wrap:hover .tips-pop,
+  .tips-wrap:focus-within .tips-pop,
+  .tips-wrap.is-open .tips-pop { transform: translate(0, 0); }
 }
 
 /* 投稿类型：白底页上给卡片浅灰底，形成整齐三列 */

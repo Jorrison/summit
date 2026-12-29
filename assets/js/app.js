@@ -27,6 +27,8 @@
       'hero.lead': '面向在港及海内外青年研究者，提供低门槛、可被引用的英文报告机会，并为联合主办出版社的两本期刊组织符合出版伦理的特刊稿源。',
       'hero.ctaPrimary': '立即投稿',
       'hero.ctaSecondary': '下载投稿模板',
+      'hero.tips': '投稿须知',
+      'hero.tipsBody': '本次峰会投审稿系统由 <strong>Microsoft</strong> 提供。请先点击右侧「下载投稿模板」，按格式粗略修改（不必过于工整，后期排版部会进一步排版），再点击左侧「立即投稿」按钮注册账号，进入投稿页面后点击左上角「+Create New Submission」，并选择：<br><br><strong>1、主会场「HKYS2027」</strong><br><br><strong>2、分论坛一 Engineering and Technology Solutions for Sustainable Development</strong>（面向自然科学学科，包括但不限于理、工、农、医等）<br><br><strong>3、分论坛二 Society, Market and Governance in the Age of AI</strong>（面向社会科学学科，包括但不限于人文、商、法等等）',
       'hero.meta.date.label': '时间',
       'hero.meta.date.value': '2027 年 3 月 20 日',
       'hero.meta.venue.label': '地点',
@@ -412,6 +414,8 @@
       'hero.lead': 'A low-threshold, citable English-language presentation opportunity for young researchers in Hong Kong and beyond, and a source of ethically sourced special-issue papers for the two partner journals.',
       'hero.ctaPrimary': 'Submit your paper',
       'hero.ctaSecondary': 'Download template',
+      'hero.tips': 'Submission guide',
+      'hero.tipsBody': 'The submission and review system is provided by <strong>Microsoft</strong>. First click "Download template" on the right and edit your paper roughly into that format (it need not be polished; the typesetting team will refine it later). Then click "Submit now" on the left to register an account, open the submission page, click "+Create New Submission" at the top left, and choose:<br><br><strong>1. Main hall "HKYS2027"</strong><br><br><strong>2. Track 1 — Engineering and Technology Solutions for Sustainable Development</strong> (natural sciences, including but not limited to science, engineering, agriculture and medicine)<br><br><strong>3. Track 2 — Society, Market and Governance in the Age of AI</strong> (social sciences, including but not limited to humanities, business and law)',
       'hero.meta.date.label': 'Date',
       'hero.meta.date.value': '20 March 2027',
       'hero.meta.venue.label': 'Venue',
@@ -880,6 +884,24 @@
     return `<span class="pill ${esc(status)}">${esc(t(key))}</span>`;
   }
 
+  function mountTips() {
+    const wrap = document.querySelector('.tips-wrap');
+    if (!wrap) return;
+    const btn = wrap.querySelector('.tips-btn');
+    if (!btn) return;
+    btn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      const open = wrap.classList.toggle('is-open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    document.addEventListener('click', () => {
+      if (wrap.classList.contains('is-open')) {
+        wrap.classList.remove('is-open');
+        btn.setAttribute('aria-expanded', 'false');
+      }
+    });
+  }
+
   async function mountHeader() {
     mountLangSwitch();
     const area = document.getElementById('userArea');
@@ -955,5 +977,6 @@
   document.addEventListener('DOMContentLoaded', () => {
     applyI18n();
     mountHeader();
+    mountTips();
   });
 })();

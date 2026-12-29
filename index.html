@@ -7,7 +7,7 @@
   <meta name="description" content="首届香港青年学者峰会（Inaugural Hong Kong Young Scholars Summit 2027）官方投稿与评审系统。2027 年 3 月于香港举行，主题为智能系统与可持续未来。" />
   <link rel="icon" type="image/png" href="favicon.png" />
   <link rel="apple-touch-icon" href="favicon.png" />
-  <link rel="stylesheet" href="assets/css/site.css?v=20261233" />
+  <link rel="stylesheet" href="assets/css/site.css?v=20261234" />
 </head>
 <body>
   <header class="site-header">
@@ -152,6 +152,12 @@
     <div class="wrap hero-foot">
       <div class="hero-actions">
         <a class="btn btn-primary btn-shimmer" href="https://cmt3.research.microsoft.com/HKYS2027"><span data-i18n="hero.ctaPrimary">立即投稿</span></a>
+        <div class="tips-wrap">
+          <button type="button" class="btn btn-ghost tips-btn" aria-expanded="false"><span data-i18n="hero.tips">投稿须知</span></button>
+          <div class="tips-pop" role="tooltip">
+            <p data-i18n="hero.tipsBody" data-i18n-html></p>
+          </div>
+        </div>
         <a class="btn btn-ghost" href="templates/HKYS2027-Paper-Template.docx" download><span data-i18n="hero.ctaSecondary">下载投稿模板</span></a>
       </div>
       <dl class="hero-meta">
@@ -550,7 +556,7 @@
     </div>
   </footer>
 
-  <script src="assets/js/app.js?v=20261232"></script>
+  <script src="assets/js/app.js?v=20261234"></script>
   <script>
     (function () {
       const slides = Array.from(document.querySelectorAll('.hero-slide'));
